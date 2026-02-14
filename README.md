@@ -47,6 +47,7 @@ This repo includes a workflow template at .github/workflows/deploy.yml. To use i
   - AWS_SECRET_ACCESS_KEY
   - AWS_REGION
   - S3_BUCKET
+  - CLOUDFRONT_DISTRIBUTION_ID (optional, for cache invalidation)
 
 Then push to main to deploy.
 
