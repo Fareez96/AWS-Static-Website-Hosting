@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Espresso placeholder">
+  <rect width="800" height="600" fill="#efe3d6" />
+  <rect x="120" y="180" width="560" height="260" rx="50" fill="#8b5e3c" />
+  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-family="Arial" font-size="36" fill="#f6efe7">Espresso</text>
+</svg>

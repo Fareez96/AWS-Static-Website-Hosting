@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    Cloud Brew Cafe - Static Website
+    Purpose: Single-page layout with sections for Home, About, Menu, Gallery, Contact
+  -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Cloud Brew Cafe - artisan coffee, cozy vibes, and fresh bites." />
+  <title>Cloud Brew Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Sticky navigation bar -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary">
+      <a class="brand" href="#home" aria-label="Cloud Brew Cafe home">
+        <span class="brand-mark">CB</span>
+        <span class="brand-name">Cloud Brew Cafe</span>
+      </a>
+
+      <!-- Mobile menu toggle -->
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <!-- Navigation links -->
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home / Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-kicker">Slow mornings. Bold flavors.</p>
+        <h1>Cloud Brew Cafe</h1>
+        <p class="hero-tagline">Artisan coffee and fresh bakes in the heart of the city.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Visit Us</a>
+          <a class="btn btn-ghost" href="#menu">Order Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="section-content">
+        <div class="section-heading">
+          <h2>About Us</h2>
+          <p>We are a neighborhood cafe crafting cloud-soft moments with every cup.</p>
+        </div>
+        <div class="about-grid">
+          <article class="about-card">
+            <h3>Our Story</h3>
+            <p>
+              Cloud Brew Cafe began with a simple idea: create a warm, welcoming space where
+              people can slow down and savor carefully roasted coffee. We blend local warmth with
+              global coffee culture to keep your mornings inspired.
+            </p>
+          </article>
+          <article class="about-card">
+            <h3>Our Mission</h3>
+            <p>
+              We champion quality at every step, from ethically sourced beans to handcrafted
+              brews. Each drink and bite is prepared with intention, ensuring consistent flavor
+              and a comforting experience.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section section-alt">
+      <div class="section-content">
+        <div class="section-heading">
+          <h2>Menu Highlights</h2>
+          <p>Signature coffees and curated bites with honest pricing.</p>
+        </div>
+        <div class="menu-grid">
+          <div class="menu-card">
+            <h3>Coffee</h3>
+            <ul class="menu-list">
+              <li>
+                <span>Espresso</span>
+                <span>₹160</span>
+              </li>
+              <li>
+                <span>Latte</span>
+                <span>₹220</span>
+              </li>
+              <li>
+                <span>Cappuccino</span>
+                <span>₹210</span>
+              </li>
+              <li>
+                <span>Cold Brew</span>
+                <span>₹240</span>
+              </li>
+            </ul>
+          </div>
+          <div class="menu-card">
+            <h3>Snacks</h3>
+            <ul class="menu-list">
+              <li>
+                <span>Sandwich</span>
+                <span>₹180</span>
+              </li>
+              <li>
+                <span>Croissant</span>
+                <span>₹140</span>
+              </li>
+              <li>
+                <span>Muffin</span>
+                <span>₹120</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section">
+      <div class="section-content">
+        <div class="section-heading">
+          <h2>Gallery</h2>
+          <p>Moments from our cafe, our coffee, and our community.</p>
+        </div>
+        <div class="gallery-grid">
+          <img src="images/coffee-1.svg" alt="Fresh espresso shot" />
+          <img src="images/coffee-2.svg" alt="Latte art" />
+          <img src="images/cafe-1.svg" alt="Cafe interior" />
+          <img src="images/cafe-2.svg" alt="Warm seating area" />
+          <img src="images/food-1.svg" alt="Croissant and coffee" />
+          <img src="images/food-2.svg" alt="Muffin and latte" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="section-content">
+        <div class="section-heading">
+          <h2>Contact</h2>
+          <p>Come say hello or reach us anytime.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Visit</h3>
+            <p>42 Cloud Avenue, Bengaluru, Karnataka</p>
+          </div>
+          <div class="contact-card">
+            <h3>Call</h3>
+            <p>+91 9064483583</p>
+          </div>
+          <div class="contact-card">
+            <h3>Email</h3>
+            <p>hello@cloudbrewcafe.com</p>
+          </div>
+          <div class="contact-card contact-map">
+            <h3>Find Us</h3>
+            <div class="map-placeholder" aria-label="Google Maps placeholder">
+              <span>Google Maps Embed Placeholder</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="brand-mark">CB</span>
+        <span>Cloud Brew Cafe</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://facebook.com" target="_blank" rel="noreferrer">Facebook</a>
+        <a href="https://twitter.com" target="_blank" rel="noreferrer">Twitter</a>
+      </div>
+      <p class="footer-note">© 2026 Cloud Brew Cafe. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Seating placeholder">
+  <rect width="800" height="600" fill="#f3e7db" />
+  <rect x="130" y="170" width="540" height="280" rx="50" fill="#7b4f33" opacity="0.75" />
+  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-family="Arial" font-size="34" fill="#f6efe7">Seating Area</text>
+</svg>
